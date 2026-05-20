@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ML Project Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="birthday-app">
+      <section class="hack-screen" id="hackScreen" aria-label="Fake hacking screen">
+        <div class="hack-grid" aria-hidden="true"></div>
+        <div class="hack-panel">
+          <div class="dashboard-top">
+            <span class="status-dot"></span>
+            <span>ML Project Security Monitor</span>
+          </div>
+          <p class="tagline">Critical system alert</p>
+          <h1>Website breach detected</h1>
+          <p class="console-line">unauthorized_session.py injected unknown media payload...</p>
+          <div class="terminal-box hack-terminal" aria-label="Fake hacking details">
+            <span>firewall_status = FAILED</span>
+            <span>model_weights.pkl corrupted</span>
+            <span>camera_roll_access = PENDING</span>
+            <span>recovery_patch_available = TRUE</span>
+          </div>
+          <button class="reveal-button" id="hackButton" type="button">
+            Run recovery patch
+          </button>
+        </div>
+      </section>
+
+      <section class="intro-screen hidden" id="introScreen" aria-label="Birthday intro">
+        <div class="sparkles" aria-hidden="true"></div>
+        <div class="dog-stage" aria-label="Dance prank video">
+          <div class="spotlight"></div>
+          <div class="reel-frame">
+            <div class="reel-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <video
+              class="dance-video"
+              id="danceVideo"
+              src="assets/husky1.mp4"
+              autoplay
+              muted
+              loop
+              playsinline
+            ></video>
+            <div class="reel-label" id="reelLabel">famous dog dance</div>
+          </div>
+          <div class="beat beat-one"></div>
+          <div class="beat beat-two"></div>
+          <div class="beat beat-three"></div>
+        </div>
+
+        <div class="intro-copy fake-dashboard">
+          <div class="dashboard-top">
+            <span class="status-dot"></span>
+            <span>ML Project Console</span>
+          </div>
+          <p class="tagline">Warning detected</p>
+          <h1 id="introTitle">Project hacked?</h1>
+          <p class="console-line" id="consoleLine">model_accuracy.exe stopped working...</p>
+          <div class="terminal-box" aria-label="Fake hacked console">
+            <span>ACCESS DENIED</span>
+            <span>dataset_manya.csv opened</span>
+            <span>unknown_payload = TRUE</span>
+            <span id="danceStatus">dog_dance.mp4 loading...</span>
+          </div>
+          <button class="reveal-button" id="revealButton" type="button">
+            Click: go to cat dance
+          </button>
+        </div>
+      </section>
+
+      <section class="celebration hidden" id="celebration" aria-label="Birthday wishes">
+        <canvas class="confetti-canvas" id="confettiCanvas"></canvas>
+
+        <header class="hero">
+          <div class="hero-media">
+            <img src="assets/manya1.jpeg" alt="Manya birthday memory" />
+          </div>
+          <div class="hero-copy">
+            <p class="tagline">Plot twist. Not hacked.</p>
+            <h2>Happy Birthday Manya</h2>
+            <p>
+              Your ML project is safe. We only hacked the screen for cake,
+              drama, and birthday wishes.
+            </p>
+            <button class="back-dance-button" id="backDanceButton" type="button">
+              Back to husky dances
+            </button>
+          </div>
+        </header>
+
+        <section class="wish-strip" aria-label="Wishes from three girls">
+          <article class="wish-card">
+            <span>01</span>
+            <h3>Girl One</h3>
+            <p>
+              Birthday rule: no sad face, only cake face.
+            </p>
+          </article>
+          <article class="wish-card">
+            <span>02</span>
+            <h3>Girl Two</h3>
+            <p>
+              You are 2005 born, but your childish behavior is still loading.
+            </p>
+          </article>
+          <article class="wish-card">
+            <span>03</span>
+            <h3>Girl Three</h3>
+            <p>
+              Stay cute, stay weird, and send snacks after seeing this.
+            </p>
+          </article>
+        </section>
+
+        <section class="memory-section" aria-label="Manya photos and videos">
+          <div class="section-heading">
+            <p class="tagline">Evidence folder</p>
+            <h2>Manya Being Manya</h2>
+          </div>
+
+          <div class="memory-story" id="memoryStory">
+            <figure class="memory-tile">
+              <img src="assets/manya2.jpeg" alt="Manya memory 2" />
+              <figcaption>Main character proof</figcaption>
+            </figure>
+            <figure class="memory-tile">
+              <img src="assets/manya3.jpeg" alt="Manya memory 3" />
+            </figure>
+            <figure class="memory-tile video-tile">
+              <video src="assets/manya7.mp4" controls muted playsinline preload="metadata"></video>
+            </figure>
+            <figure class="memory-tile">
+              <img src="assets/manya4.jpeg" alt="Manya memory 4" />
+              <figcaption>No explanation needed</figcaption>
+            </figure>
+            <figure class="memory-tile">
+              <img src="assets/manya5.jpeg" alt="Manya memory 5" />
+            </figure>
+            <figure class="memory-tile">
+              <img src="assets/manya6.jpeg" alt="Manya memory 6" />
+            </figure>
+            <figure class="memory-tile video-tile">
+              <video src="assets/manya8.mp4" controls muted playsinline preload="metadata"></video>
+            </figure>
+            <figure class="memory-tile">
+              <img src="assets/manya9.jpeg" alt="Manya memory 9" />
+            </figure>
+            <figure class="memory-tile">
+              <img src="assets/manya10.jpeg" alt="Manya memory 10" />
+            </figure>
+            <figure class="memory-tile video-tile">
+              <video src="assets/manya11.mp4" controls muted playsinline preload="metadata"></video>
+              <figcaption>Caught in 4K</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <footer class="final-note">
+          <p>From your three problem girls</p>
+          <strong>Happy Birthday, Manya</strong>
+        </footer>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
